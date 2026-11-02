@@ -16,15 +16,43 @@ For example, a small office might have several computers, a router, network swit
 
 ## Android Development Environment
 
-Android Studio is the development environment I am using on my MacBook Pro. It provides tools for creating Android projects, writing code, managing the Android SDK, and testing applications.
+For this course, I have been working with two different development environments. Android Studio is installed locally on my Intel-based MacBook Pro, while the introductory Hello World exercise was completed through the uCertify lab environment.
 
-The Android SDK includes tools and libraries needed to build Android applications. An Android Virtual Device can also be used to test an application without requiring a separate physical Android phone.
+The uCertify lab allowed me to work through the introductory exercise using the development environment provided by the course. Having Android Studio installed on my Mac also gives me the option to develop and test my own Android applications outside the online lab.
 
-I already had Android Studio installed before working through these course activities. I verified the SDK configuration and completed the introductory Hello World exercise using the course development environment.
+### Setting Up Android Studio and the Android SDK on macOS
 
-I also completed the introductory MIT App Inventor activities. App Inventor takes a different approach by using a visual interface and blocks to represent application behavior. This made it useful for understanding how interface components and programming logic work together.
+The following steps describe how another student can set up a local Android development environment.
 
-**[Insert your own screenshot of Android Studio or the completed Hello World exercise here.]**
+1. Visit the official Android Studio website at https://developer.android.com/studio.
+2. Download the macOS version appropriate for the computer's processor.
+3. Open the downloaded installation file and move Android Studio into the Applications folder.
+4. Launch Android Studio and follow the initial setup wizard.
+5. Allow Android Studio to download the recommended SDK components.
+6. From the Welcome screen, open **More Actions → SDK Manager**.
+7. Under **SDK Platforms**, verify that an Android SDK platform is installed.
+8. Under **SDK Tools**, check for Android SDK Build-Tools, Platform-Tools, and Android Emulator.
+9. Apply any required installations and allow them to finish.
+
+Since Android Studio was already installed on my Mac, I verified the SDK components rather than repeating the installation.
+
+### Running the First Android Application
+
+I completed the Hello World exercise inside the uCertify lab environment, following the instructions provided in the course.
+
+For students using Android Studio locally, the general process is:
+
+1. Open Android Studio and select **New Project**.
+2. Choose a basic phone application template.
+3. Enter a project name and select the appropriate development settings.
+4. Allow Android Studio to create the project and complete the initial Gradle synchronization.
+5. Open **Device Manager** and create an Android Virtual Device if one is not already available.
+6. Select a compatible Android system image and finish configuring the virtual device.
+7. Start the emulator, select it as the deployment target, and click **Run**.
+8. Verify that the application launches successfully.
+
+These are general local-development instructions. My completed Hello World exercise was performed in uCertify rather than through a local Android Studio emulator.
+
 
 ## Development Process
 
