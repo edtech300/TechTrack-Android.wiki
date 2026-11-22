@@ -62,6 +62,7 @@ Testing will focus on entering information, saving records, displaying saved equ
 The expected result is a working Android application that demonstrates basic inventory management while addressing a practical technology-related problem.
 
 The project will also provide experience with Android development, version control, application testing, and technical documentation.
+
 ## 11. Project Progress Update — Activity Submission 3
 
 The TechTrack project is continuing to move from the initial planning stage toward application development. The main goal remains to create an Android application that can help users organize and manage information about their technology equipment.
@@ -70,7 +71,7 @@ During the earlier stages of the project, I established the purpose of the appli
 
 I have completed introductory Android development activities through the course's learning environment and installed Android Studio on my Mac to prepare for further development.
 
-For this project update, I am reviewing the original requirements, updating the documentation, and organizing the remaining development tasks. The next priority is to begin implementing the application interface and basic device inventory features.
+Since the initial documentation update, I have also made progress on the application itself. I created the TechTrack Android project and developed the first working version of the home screen and equipment inventory. Users can now enter device information through a form, save it temporarily, and view their devices within the application. I tested these features using the Android emulator and pushed the source code to GitHub.
 
 One challenge has been moving from the planning and introductory exercises to developing an actual application. To keep the project manageable, I plan to focus on the essential inventory functions before considering more advanced features such as cloud synchronization.
 
@@ -101,13 +102,25 @@ The following changelog tracks the project's previous progress, current updates,
 - Identified the remaining tasks required for application development.
 - Prepared the project for continued development and GitHub updates.
 
-### Version 0.4 — Initial Application Development (Planned)
+### ### Version 0.4 — Initial Application Development (Completed)
 
-- Create the initial Android application project.
-- Develop a basic home screen.
-- Create an interface for entering device information.
-- Begin implementing the ability to display equipment records.
-- Test basic navigation and user input.
+During this stage, TechTrack moved from project planning into actual Android application development. I created the application using Kotlin and Jetpack Compose and successfully tested it using the Android emulator.
+
+**Completed Updates:**
+
+- Created the TechTrack project in Android Studio.
+- Developed the initial home screen and inventory layout.
+- Implemented an interactive Add Device button.
+- Added fields for device name, type, manufacturer, model, and IP address.
+- Implemented the Save Device function with basic device-name validation.
+- Created a temporary in-memory inventory list.
+- Added functionality to display multiple devices on the home screen.
+- Successfully tested the application using Android Emulator API 37.
+- Committed and pushed the source code to the GitHub repository.
+
+**Current Limitations:**
+
+Device records are stored temporarily in application memory. Persistent local storage, editing, deleting, and additional input validation are planned for future development.
 
 ### Version 0.5 — Inventory Features and Testing (Planned)
 
