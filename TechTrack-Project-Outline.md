@@ -53,7 +53,7 @@ Testing will focus on entering information, saving records, displaying saved equ
 
 ## 9. Development Timeline
 - **Weeks 1–2:** Research, project planning, GitHub setup, and documentation
-- **Week 3:** Initial application code and README updates
+- **Week 3:** Development preparation, introductory Android exercises, and review of application requirements.
 - **Weeks 4–5:** Develop inventory management features
 - **Weeks 6–7:** Test, troubleshoot, and improve the application
 - **Week 8:** Finalize and submit the project
@@ -62,3 +62,75 @@ Testing will focus on entering information, saving records, displaying saved equ
 The expected result is a working Android application that demonstrates basic inventory management while addressing a practical technology-related problem.
 
 The project will also provide experience with Android development, version control, application testing, and technical documentation.
+## 11. Project Progress Update — Activity Submission 3
+
+The TechTrack project is continuing to move from the initial planning stage toward application development. The main goal remains to create an Android application that can help users organize and manage information about their technology equipment.
+
+During the earlier stages of the project, I established the purpose of the application, identified the intended users, and outlined the features needed for basic inventory management. I also created the GitHub repository and Wiki pages to organize the project documentation.
+
+I have completed introductory Android development activities through the course's learning environment and installed Android Studio on my Mac to prepare for further development.
+
+For this project update, I am reviewing the original requirements, updating the documentation, and organizing the remaining development tasks. The next priority is to begin implementing the application interface and basic device inventory features.
+
+One challenge has been moving from the planning and introductory exercises to developing an actual application. To keep the project manageable, I plan to focus on the essential inventory functions before considering more advanced features such as cloud synchronization.
+
+## 12. Version Changelog
+
+The following changelog tracks the project's previous progress, current updates, and planned development.
+
+### Version 0.1 — Initial Planning (Previous)
+
+- Established the TechTrack application concept.
+- Identified the business problem and target users.
+- Outlined the primary application features.
+- Created the GitHub repository.
+- Developed the initial project outline and documentation.
+
+### Version 0.2 — Development Preparation (Previous)
+
+- Continued researching Android application development.
+- Completed introductory Android activities in the course learning environment.
+- Installed Android Studio for future development.
+- Reviewed the application's design and storage requirements.
+
+### Version 0.3 — Project Documentation Update (Current)
+
+- Reviewed the original application outline.
+- Updated the documentation to reflect current progress.
+- Added a version changelog to track project development.
+- Identified the remaining tasks required for application development.
+- Prepared the project for continued development and GitHub updates.
+
+### Version 0.4 — Initial Application Development (Planned)
+
+- Create the initial Android application project.
+- Develop a basic home screen.
+- Create an interface for entering device information.
+- Begin implementing the ability to display equipment records.
+- Test basic navigation and user input.
+
+### Version 0.5 — Inventory Features and Testing (Planned)
+
+- Implement local storage for equipment information.
+- Add functionality for editing and deleting device records.
+- Test the application using an Android emulator or compatible device.
+- Identify and correct errors.
+- Update the GitHub repository and README documentation.
+
+### Version 1.0 — Final Project (Planned)
+
+- Complete the core inventory management features.
+- Perform final application testing.
+- Review the interface for usability and consistency.
+- Finalize the README and project documentation.
+- Submit the completed application in Module 8.
+
+## 13. Next Steps
+
+The next phase of TechTrack will focus on building a working version of the application rather than adding unnecessary features.
+
+My immediate goal is to create a basic interface that allows users to enter information about their devices and view that information within the application. Once those functions are working, I can begin adding local storage and the ability to update or remove existing records.
+
+I will also continue using GitHub to track changes and maintain documentation throughout development. Keeping the project organized will make it easier to identify progress, troubleshoot problems, and prepare the final submission.
+
+By the end of week 7, my goal is to have the application code and updated README published to GitHub so the final week can focus on testing, corrections, and submission.
