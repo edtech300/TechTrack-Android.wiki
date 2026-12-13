@@ -1,149 +1,98 @@
-# TechTrack — Android Application Project Outline
+# TechTrack | Android IT Equipment Tracker
 
-## 1. Introduction
-TechTrack is a proposed Android application that will help individuals and small businesses organize information about their IT equipment. The application will focus on making device information easy to record, find, and update.
+**Branden Edwards · Saint Leo University · Module 8 · Version 1.0 candidate**
 
-## 2. Business Problem
-As networks grow, keeping track of computers, routers, switches, servers, and other devices becomes more difficult. Important information may be scattered across spreadsheets, notes, or different management interfaces.
+[GitHub README](https://github.com/edtech300/TechTrack-Android/blob/main/README.md) · [Project Wiki](https://github.com/edtech300/TechTrack-Android/wiki/TechTrack-Project-Outline)
 
-The goal of TechTrack is to provide one convenient place to maintain an equipment inventory.
+## I. Project description
 
-## 3. Target Users
-The application is intended for:
-- Home network enthusiasts
-- Small business owners
-- IT students
-- Individuals managing multiple technology devices
+**A. Purpose.** TechTrack gives a person responsible for IT equipment a portable inventory. A technician standing in front of a switch can check its model, identify its assigned address and record a move before leaving the room.
 
-## 4. Planned Application Features
-The initial version will focus on basic inventory management.
+**B. Intended users.** The first users are small business owners, home network administrators and IT students who maintain their own equipment. A single person can manage the inventory on one Android device.
 
-Users should be able to:
-- Add a device to their inventory
-- Record the device name, type, manufacturer, model, and IP address
-- Record the device's location and status
-- View saved devices
-- Edit or delete equipment records
+## II. Problem addressed
 
-## 5. Development Approach
-The application will be developed for Android using the tools introduced in the course.
+**A. Scattered records.** A spreadsheet may list a switch’s IP address while a handwritten label identifies its room. After a move, those records can disagree. A technician then has to decide which information to trust before starting a repair.
 
-MIT App Inventor will be used for introductory development exercises. Android development tools and the Android SDK will be explored for building and testing the application.
+**B. Design objective.** TechTrack keeps identification, location and operating status together. A useful test is whether a user can move a switch from Lab A to Lab B, restart the app and find one updated record by searching for Lab B.
 
-GitHub will be used to manage project files and document development progress.
+## III. Platform
 
-## 6. Local Storage and Cloud Technology
-The first version of TechTrack is planned to store inventory information locally.
+**A. Development environment.** The project began with introductory MIT App Inventor exercises. The Android Studio application uses Kotlin and Jetpack Compose. It targets Android API 37 and supports API 26 and later.
 
-A future version may use Firebase or another cloud service to synchronize information between devices. Cloud storage could improve accessibility, but it would also introduce additional security and connectivity considerations.
+**B. Operating environment.** Users enter records manually and can work offline. The optional light sensor provides a reminder to check labels in dim rooms. Phones without that sensor retain all inventory functions.
 
-## 7. Application Design
-The proposed application will include:
-- A home screen displaying saved equipment
-- A form for adding new devices
-- A device details screen
-- Options to edit and remove records
+## IV. Front-end and back-end support
 
-The interface will prioritize simplicity and ease of use.
+**A. Front end.** Compose displays an inventory list, a search field and a shared add/edit dialog. Each card shows the populated details and offers Edit and Delete. The active count and bar summarize the entire inventory even when a search narrows the list.
 
-## 8. Testing
-The application will be tested using an Android emulator or compatible Android device.
+**B. Local storage.** The app assigns each new record a unique identifier and stores its fields as a JSON array in private Android SharedPreferences. Editing reuses the identifier, so two devices can share a name. The app reloads saved records when it starts.
 
-Testing will focus on entering information, saving records, displaying saved equipment, and handling invalid or missing inputs.
+**C. Scope and limitations.** No remote server or account is required. Status reflects the user’s last entry. The app does not monitor network availability. Clearing app data can erase the inventory. Shared access and cloud synchronization remain future work.
 
-## 9. Development Timeline
-- **Weeks 1–2:** Research, project planning, GitHub setup, and documentation
-- **Week 3:** Development preparation, introductory Android exercises, and review of application requirements.
-- **Weeks 4–5:** Develop inventory management features
-- **Weeks 6–7:** Test, troubleshoot, and improve the application
-- **Week 8:** Finalize and submit the project
+## V. Functionality
 
-## 10. Expected Outcome
-The expected result is a working Android application that demonstrates basic inventory management while addressing a practical technology-related problem.
+**A. Create a record.**
 
-The project will also provide experience with Android development, version control, application testing, and technical documentation.
+1. Choose Add device and enter a name. Type, manufacturer, model, IPv4 address and location are optional.
+2. Select Active, Spare or Repair. Save becomes available when the name contains text and any supplied address has four numeric parts from 0 through 255.
+3. Save the record. A visual confirmation appears, and the app requests a click sound subject to the phone’s sound settings.
 
-## 11. Project Progress Update — Activity Submission 3
+**B. Retrieve and update a record.** Search any field, open Edit, change the location or status and save. The search clears so the revised record is visible. Cancel discards the draft.
 
-The TechTrack project is continuing to move from the initial planning stage toward application development. The main goal remains to create an Android application that can help users organize and manage information about their technology equipment.
+**C. Remove a record.** Delete opens a prompt naming the selected device. Cancel preserves it. Confirming removes the selected identifier and updates the totals.
 
-During the earlier stages of the project, I established the purpose of the application, identified the intended users, and outlined the features needed for basic inventory management. I also created the GitHub repository and Wiki pages to organize the project documentation.
+## VI. Design and wireframes
 
-I have completed introductory Android development activities through the course's learning environment and installed Android Studio on my Mac to prepare for further development.
+![Inventory with device details, edit form and delete confirmation](https://raw.githubusercontent.com/edtech300/TechTrack-Android/main/docs/Wireframes.png)
 
-Since the initial documentation update, I have also made progress on the application itself. I created the TechTrack Android project and developed the first working version of the home screen and equipment inventory. Users can now enter device information through a form, save it temporarily, and view their devices within the application. I tested these features using the Android emulator and pushed the source code to GitHub.
+**A. Inventory.** The first wireframe shows a switch in Lab A. The card places the address beside the equipment details so users can check both without opening another screen.
 
-One challenge has been moving from the planning and introductory exercises to developing an actual application. To keep the project manageable, I plan to focus on the essential inventory functions before considering more advanced features such as cloud synchronization.
+**B. Editing.** The second wireframe shows the same switch moving to Lab B. The form starts with the saved values, reducing retyping. The drawing condenses the scrollable controls.
 
-## 12. Version Changelog
+**C. Deletion.** The third wireframe shows the separate confirmation step. These original wireframes illustrate the design with fictional data.
 
-The following changelog tracks the project's previous progress, current updates, and planned development.
+## VII. Development history
 
-### Version 0.1 — Initial Planning (Previous)
+| Version | Milestone |
+| --- | --- |
+| 0.1 | Defined the inventory problem, identified users and established the repository and outline. |
+| 0.2 | Completed introductory Android exercises, installed Android Studio and reviewed storage needs. |
+| 0.3 | Revised the outline and created the Wiki changelog for Activity Submission 3. |
+| 0.4 | Built the Kotlin and Compose prototype. The API 37 emulator test covered the home screen, entry form and temporary list. |
+| 0.5 scope | Incorporated persistence, editing, deletion and address validation into the final candidate. This work was combined with 1.0. |
+| 1.0 candidate | Added location, status, search, a summary bar, save feedback and a light sensor hint. Prepared the APK, source package and report. |
 
-- Established the TechTrack application concept.
-- Identified the business problem and target users.
-- Outlined the primary application features.
-- Created the GitHub repository.
-- Developed the initial project outline and documentation.
+## VIII. Implementation and verification
 
-### Version 0.2 — Development Preparation (Previous)
+**A. Android Studio component mapping.** The implementation is in MainActivity.kt under app/src/main/java/com/example/techtrack.
 
-- Continued researching Android application development.
-- Completed introductory Android activities in the course learning environment.
-- Installed Android Studio for future development.
-- Reviewed the application's design and storage requirements.
+| Course concept | Implementation and observable behavior |
+| --- | --- |
+| Buttons and images | Button and TextButton trigger actions. Image displays the Android agenda icon beside the title. |
+| Canvas and arrangements | Canvas draws the active fraction. Column, Row and LazyColumn arrange controls and scrolling records. |
+| Sound and sensors | AudioManager requests a save click. SensorManager delivers ambient light readings while the activity is visible. |
+| Behaviors and event arguments | The field callback receives new text and updates the indexed field. onSensorChanged receives a SensorEvent and checks its lux value. |
+| Variables | devices holds saved records, query filters them, editor identifies the draft and removal tracks pending deletion. |
 
-### Version 0.3 — Project Documentation Update (Current)
+**B. Verification.** Two JUnit tests passed across eleven address examples. The candidate compiled, and Android signature verification passed. The API 37 emulator result above applies to v0.4. Final device testing remains pending.
 
-- Reviewed the original application outline.
-- Updated the documentation to reflect current progress.
-- Added a version changelog to track project development.
-- Identified the remaining tasks required for application development.
-- Prepared the project for continued development and GitHub updates.
+**C. Acceptance test.** Add two devices with the same name and different rooms. Check that a blank name and 256.0.0.1 prevent saving. Edit one room, restart and search for it. Confirm that the other record remains unchanged. Cancel a deletion, then confirm it and restart again. Check the count, status bar, sound settings and light hint.
 
-### ### Version 0.4 — Initial Application Development (Completed)
+## IX. Reflection and next steps
 
-During this stage, TechTrack moved from project planning into actual Android application development. I created the application using Kotlin and Jetpack Compose and successfully tested it using the Android emulator.
+**A. Reflection.** In the first working version, I could enter several devices and see them on the screen. Closing the app exposed the most important gap in that design. An inventory is useful only if I can come back later and trust the record. That changed how I defined a successful save. I now include reopening the app and checking the same device in my test plan.
 
-**Completed Updates:**
+**B. Next steps.** I would test the workflow with a small group of technicians and compare lookup times with their existing spreadsheets. Before adding shared access, I would prioritize a backup and restore option so users can move their records to another phone.
 
-- Created the TechTrack project in Android Studio.
-- Developed the initial home screen and inventory layout.
-- Implemented an interactive Add Device button.
-- Added fields for device name, type, manufacturer, model, and IP address.
-- Implemented the Save Device function with basic device-name validation.
-- Created a temporary in-memory inventory list.
-- Added functionality to display multiple devices on the home screen.
-- Successfully tested the application using Android Emulator API 37.
-- Committed and pushed the source code to the GitHub repository.
+## X. Portfolio and project materials
 
-**Current Limitations:**
+[Android APK](https://github.com/edtech300/TechTrack-Android/releases/download/v1.0/TechTrack.apk) · [Source ZIP](https://github.com/edtech300/TechTrack-Android/releases/download/v1.0/TechTrack-source.zip)
 
-Device records are stored temporarily in application memory. Persistent local storage, editing, deleting, and additional input validation are planned for future development.
+The QR code points to the v1.0 APK release asset. The download links require publication of both assets under that tag.
 
-### Version 0.5 — Inventory Features and Testing (Planned)
+<img src="https://raw.githubusercontent.com/edtech300/TechTrack-Android/main/docs/APK-QR.png" alt="TechTrack APK download QR code" width="180">
 
-- Implement local storage for equipment information.
-- Add functionality for editing and deleting device records.
-- Test the application using an Android emulator or compatible device.
-- Identify and correct errors.
-- Update the GitHub repository and README documentation.
+To build from source, open the extracted TechTrack folder in Android Studio with SDK 37 installed, sync Gradle and run the app module. The command-line build is `./gradlew testDebugUnitTest assembleDebug`.
 
-### Version 1.0 — Final Project (Planned)
-
-- Complete the core inventory management features.
-- Perform final application testing.
-- Review the interface for usability and consistency.
-- Finalize the README and project documentation.
-- Submit the completed application in Module 8.
-
-## 13. Next Steps
-
-The next phase of TechTrack will focus on building a working version of the application rather than adding unnecessary features.
-
-My immediate goal is to create a basic interface that allows users to enter information about their devices and view that information within the application. Once those functions are working, I can begin adding local storage and the ability to update or remove existing records.
-
-I will also continue using GitHub to track changes and maintain documentation throughout development. Keeping the project organized will make it easier to identify progress, troubleshoot problems, and prepare the final submission.
-
-By the end of week 7, my goal is to have the application code and updated README published to GitHub so the final week can focus on testing, corrections, and submission.
+The project history draws on the Activity Submission 3 README, the linked Wiki changelog and repository commits 8cec9ef and e5870a7. The wireframes are original. The application uses the Android platform’s built-in ic_menu_agenda drawable.
